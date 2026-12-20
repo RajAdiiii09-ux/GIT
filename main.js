@@ -1,0 +1,1 @@
+console.log("ham git sikkh gye h ")
