@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>College Admission Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>College Admission Form</h1>
+    <p>Please fill in the details below.</p>
+
+    <form>
+        <h3>Personal Information</h3>
+
+        Full Name:
+        <input type="text" name="fullname" >
+
+        Father's Name:
+        <input type="text" name="fathername" >
+
+        Mother's Name:
+        <input type="text" name="mothername" >
+
+        Email:
+        <input type="email" name="email" >
+
+        Phone Number:
+        <input type="tel" name="phone" >
+
+        Date of Birth:
+        <input type="date" name="dob" >
+
+         New Password:
+        <input type="password" name="password" >
+
+        Gender:
+        <input type="radio" name="gender" value="Male"> Male
+        <input type="radio" name="gender" value="Female"> Female
+        <input type="radio" name="gender" value="Other"> Other
+
+        Address:
+        <textarea name="address" rows="3"></textarea>
+
+        <h3>Course Details</h3>
+
+        Select Course:
+        <select name="course">
+            <option>B.Tech CSE</option>
+            <option>B.Tech AI/ML</option>
+            <option>B.Tech ECE</option>
+            <option>B.Tech Mech</option>
+        </select>
+
+        <h3>Upload Documents</h3>
+
+        Photograph:
+        <input type="file" name="photo">
+
+        Matriculation:
+        <input type="file" name="documents">
+
+        Intermediate:
+        <input type="file" name="documents">
+
+        <p>
+            <input type="checkbox" name="declaration" required>
+            I declare that the information is correct.
+        </p>
+
+        <button type="submit">Submit</button>
+        <!-- <button type="reset">Reset</button> -->
+    </form>
+
+</body>
+</html>
